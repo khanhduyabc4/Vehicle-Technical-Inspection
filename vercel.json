@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/mo-phong", "destination": "/ten-file-mo-phong-cua-ban.html" }
+    { "source": "/mo-phong", "destination": "/sim.html" }
   ]
 }
